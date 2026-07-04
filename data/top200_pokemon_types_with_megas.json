@@ -1,0 +1,3138 @@
+{
+  "schema_version": "1.0",
+  "type_language": "ja",
+  "type_source_note": "タイプは本編ゲーム準拠。メガシンカが存在するポケモンは、元リストの同一rank内にメガシンカ版を追加。",
+  "entry_count": 200,
+  "pokemon_count_including_megas": 240,
+  "mega_form_count_added": 40,
+  "entries": [
+    {
+      "rank": 1,
+      "pokemon": [
+        {
+          "name": "ガブリアス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ドラゴン",
+            "じめん"
+          ]
+        },
+        {
+          "name": "メガガブリアス",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ガブリアス",
+          "types": [
+            "ドラゴン",
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "pokemon": [
+        {
+          "name": "ミミッキュ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "pokemon": [
+        {
+          "name": "マスカーニャ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "pokemon": [
+        {
+          "name": "メタグロス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "エスパー"
+          ]
+        },
+        {
+          "name": "メガメタグロス",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "メタグロス",
+          "types": [
+            "はがね",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "pokemon": [
+        {
+          "name": "ブリジュラス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "pokemon": [
+        {
+          "name": "ライチュウ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "pokemon": [
+        {
+          "name": "リザードン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "ひこう"
+          ]
+        },
+        {
+          "name": "メガリザードンX",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "リザードン",
+          "types": [
+            "ほのお",
+            "ドラゴン"
+          ]
+        },
+        {
+          "name": "メガリザードンY",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "リザードン",
+          "types": [
+            "ほのお",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "pokemon": [
+        {
+          "name": "カバルドン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "pokemon": [
+        {
+          "name": "キュウコン (アローラ)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "こおり",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "pokemon": [
+        {
+          "name": "バシャーモ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "かくとう"
+          ]
+        },
+        {
+          "name": "メガバシャーモ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "バシャーモ",
+          "types": [
+            "ほのお",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "pokemon": [
+        {
+          "name": "アーマーガア",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ひこう",
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "pokemon": [
+        {
+          "name": "ムクホーク",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "pokemon": [
+        {
+          "name": "サザンドラ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "pokemon": [
+        {
+          "name": "アシレーヌ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "pokemon": [
+        {
+          "name": "ギャラドス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "ひこう"
+          ]
+        },
+        {
+          "name": "メガギャラドス",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ギャラドス",
+          "types": [
+            "みず",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "pokemon": [
+        {
+          "name": "マフォクシー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "pokemon": [
+        {
+          "name": "イダイトウ (オス)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "pokemon": [
+        {
+          "name": "ラグラージ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "じめん"
+          ]
+        },
+        {
+          "name": "メガラグラージ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ラグラージ",
+          "types": [
+            "みず",
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "pokemon": [
+        {
+          "name": "キラフロル",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "いわ",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "pokemon": [
+        {
+          "name": "ウォッシュロトム",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき",
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "pokemon": [
+        {
+          "name": "カイリュー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ドラゴン",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "pokemon": [
+        {
+          "name": "ゲッコウガ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "pokemon": [
+        {
+          "name": "オーロンゲ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "pokemon": [
+        {
+          "name": "クチート",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "フェアリー"
+          ]
+        },
+        {
+          "name": "メガクチート",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "クチート",
+          "types": [
+            "はがね",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "pokemon": [
+        {
+          "name": "ラウドボーン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "pokemon": [
+        {
+          "name": "サーフゴー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "pokemon": [
+        {
+          "name": "ペリッパー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "pokemon": [
+        {
+          "name": "ドドゲザン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく",
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "pokemon": [
+        {
+          "name": "ゲンガー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト",
+            "どく"
+          ]
+        },
+        {
+          "name": "メガゲンガー",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ゲンガー",
+          "types": [
+            "ゴースト",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "pokemon": [
+        {
+          "name": "ギルガルド",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "pokemon": [
+        {
+          "name": "ドラミドロ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "どく",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "pokemon": [
+        {
+          "name": "ドラパルト",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ドラゴン",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "pokemon": [
+        {
+          "name": "ハッサム",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし",
+            "はがね"
+          ]
+        },
+        {
+          "name": "メガハッサム",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ハッサム",
+          "types": [
+            "むし",
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "pokemon": [
+        {
+          "name": "ダイケンキ (ヒスイ)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "pokemon": [
+        {
+          "name": "ソウブレイズ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "pokemon": [
+        {
+          "name": "ウルガモス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし",
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "pokemon": [
+        {
+          "name": "スターミー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "pokemon": [
+        {
+          "name": "ミミロップ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル"
+          ]
+        },
+        {
+          "name": "メガミミロップ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ミミロップ",
+          "types": [
+            "ノーマル",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "pokemon": [
+        {
+          "name": "ブラッキー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "pokemon": [
+        {
+          "name": "バイバニラ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "こおり"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "pokemon": [
+        {
+          "name": "メガニウム",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "pokemon": [
+        {
+          "name": "フシギバナ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "どく"
+          ]
+        },
+        {
+          "name": "メガフシギバナ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "フシギバナ",
+          "types": [
+            "くさ",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "pokemon": [
+        {
+          "name": "オオニューラ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "pokemon": [
+        {
+          "name": "ルカリオ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう",
+            "はがね"
+          ]
+        },
+        {
+          "name": "メガルカリオ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ルカリオ",
+          "types": [
+            "かくとう",
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "pokemon": [
+        {
+          "name": "カメックス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず"
+          ]
+        },
+        {
+          "name": "メガカメックス",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "カメックス",
+          "types": [
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "pokemon": [
+        {
+          "name": "コノヨザル",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "pokemon": [
+        {
+          "name": "ニンフィア",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "pokemon": [
+        {
+          "name": "ハラバリー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "pokemon": [
+        {
+          "name": "マンムー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "こおり",
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "pokemon": [
+        {
+          "name": "エルフーン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "pokemon": [
+        {
+          "name": "ドヒドイデ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "どく",
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "pokemon": [
+        {
+          "name": "バンギラス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "いわ",
+            "あく"
+          ]
+        },
+        {
+          "name": "メガバンギラス",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "バンギラス",
+          "types": [
+            "いわ",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "pokemon": [
+        {
+          "name": "ヒートロトム",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき",
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "pokemon": [
+        {
+          "name": "ドリュウズ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん",
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "pokemon": [
+        {
+          "name": "ピクシー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "pokemon": [
+        {
+          "name": "マリルリ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 57,
+      "pokemon": [
+        {
+          "name": "ゾロアーク (ヒスイ)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 58,
+      "pokemon": [
+        {
+          "name": "ミロカロス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "pokemon": [
+        {
+          "name": "フラエッテ:永遠",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 60,
+      "pokemon": [
+        {
+          "name": "ユキメノコ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "こおり",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "pokemon": [
+        {
+          "name": "クエスパトラ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 62,
+      "pokemon": [
+        {
+          "name": "メタモン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "pokemon": [
+        {
+          "name": "カビゴン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "pokemon": [
+        {
+          "name": "オニシズクモ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "むし"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "pokemon": [
+        {
+          "name": "エアームド",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 66,
+      "pokemon": [
+        {
+          "name": "サーナイト",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー",
+            "フェアリー"
+          ]
+        },
+        {
+          "name": "メガサーナイト",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "サーナイト",
+          "types": [
+            "エスパー",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 67,
+      "pokemon": [
+        {
+          "name": "ジュカイン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ"
+          ]
+        },
+        {
+          "name": "メガジュカイン",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ジュカイン",
+          "types": [
+            "くさ",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 68,
+      "pokemon": [
+        {
+          "name": "ヤバソチャ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "pokemon": [
+        {
+          "name": "ジャローダ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 70,
+      "pokemon": [
+        {
+          "name": "ガルーラ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル"
+          ]
+        },
+        {
+          "name": "メガガルーラ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ガルーラ",
+          "types": [
+            "ノーマル"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 71,
+      "pokemon": [
+        {
+          "name": "シビルドン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 72,
+      "pokemon": [
+        {
+          "name": "ガオガエン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 73,
+      "pokemon": [
+        {
+          "name": "エルレイド",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー",
+            "かくとう"
+          ]
+        },
+        {
+          "name": "メガエルレイド",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "エルレイド",
+          "types": [
+            "エスパー",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "pokemon": [
+        {
+          "name": "ヤミラミ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく",
+            "ゴースト"
+          ]
+        },
+        {
+          "name": "メガヤミラミ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ヤミラミ",
+          "types": [
+            "あく",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 75,
+      "pokemon": [
+        {
+          "name": "バサギリ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし",
+            "いわ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 76,
+      "pokemon": [
+        {
+          "name": "スコヴィラン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 77,
+      "pokemon": [
+        {
+          "name": "イッカネズミ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 78,
+      "pokemon": [
+        {
+          "name": "グレンアルマ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 79,
+      "pokemon": [
+        {
+          "name": "ペンドラー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 80,
+      "pokemon": [
+        {
+          "name": "ブリムオン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 81,
+      "pokemon": [
+        {
+          "name": "ヤドラン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "エスパー"
+          ]
+        },
+        {
+          "name": "メガヤドラン",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ヤドラン",
+          "types": [
+            "みず",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 82,
+      "pokemon": [
+        {
+          "name": "ズルズキン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 83,
+      "pokemon": [
+        {
+          "name": "ジュペッタ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト"
+          ]
+        },
+        {
+          "name": "メガジュペッタ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ジュペッタ",
+          "types": [
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 84,
+      "pokemon": [
+        {
+          "name": "ヌメルゴン (ヒスイ)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 85,
+      "pokemon": [
+        {
+          "name": "ラフレシア",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 86,
+      "pokemon": [
+        {
+          "name": "エンペルト",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 87,
+      "pokemon": [
+        {
+          "name": "ホルード",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル",
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 88,
+      "pokemon": [
+        {
+          "name": "シャンデラ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト",
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "pokemon": [
+        {
+          "name": "ビビヨン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 90,
+      "pokemon": [
+        {
+          "name": "ポットデス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 91,
+      "pokemon": [
+        {
+          "name": "ユキノオー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "こおり"
+          ]
+        },
+        {
+          "name": "メガユキノオー",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ユキノオー",
+          "types": [
+            "くさ",
+            "こおり"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 92,
+      "pokemon": [
+        {
+          "name": "ヤドキング (ガラル)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "どく",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 93,
+      "pokemon": [
+        {
+          "name": "ガメノデス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "いわ",
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 94,
+      "pokemon": [
+        {
+          "name": "カエンジシ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "ノーマル"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 95,
+      "pokemon": [
+        {
+          "name": "ウインディ (ヒスイ)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "いわ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "pokemon": [
+        {
+          "name": "ミミズズ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 97,
+      "pokemon": [
+        {
+          "name": "ドデカバシ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 98,
+      "pokemon": [
+        {
+          "name": "グライオン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 99,
+      "pokemon": [
+        {
+          "name": "デカヌチャン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "フェアリー",
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 100,
+      "pokemon": [
+        {
+          "name": "ローブシン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 101,
+      "pokemon": [
+        {
+          "name": "イルカマン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 102,
+      "pokemon": [
+        {
+          "name": "ブリガロン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 103,
+      "pokemon": [
+        {
+          "name": "ウツボット",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 104,
+      "pokemon": [
+        {
+          "name": "シャワーズ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 105,
+      "pokemon": [
+        {
+          "name": "イダイトウ (メス)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 106,
+      "pokemon": [
+        {
+          "name": "ボスゴドラ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "いわ"
+          ]
+        },
+        {
+          "name": "メガボスゴドラ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ボスゴドラ",
+          "types": [
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 107,
+      "pokemon": [
+        {
+          "name": "エレザード",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき",
+            "ノーマル"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 108,
+      "pokemon": [
+        {
+          "name": "ハカドッグ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 109,
+      "pokemon": [
+        {
+          "name": "プテラ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "いわ",
+            "ひこう"
+          ]
+        },
+        {
+          "name": "メガプテラ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "プテラ",
+          "types": [
+            "いわ",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 110,
+      "pokemon": [
+        {
+          "name": "ヘラクロス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし",
+            "かくとう"
+          ]
+        },
+        {
+          "name": "メガヘラクロス",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ヘラクロス",
+          "types": [
+            "むし",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 111,
+      "pokemon": [
+        {
+          "name": "ハリーマン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 112,
+      "pokemon": [
+        {
+          "name": "サメハダー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "あく"
+          ]
+        },
+        {
+          "name": "メガサメハダー",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "サメハダー",
+          "types": [
+            "みず",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 113,
+      "pokemon": [
+        {
+          "name": "マニューラ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく",
+            "こおり"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 114,
+      "pokemon": [
+        {
+          "name": "デスバーン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 115,
+      "pokemon": [
+        {
+          "name": "エーフィ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 116,
+      "pokemon": [
+        {
+          "name": "ヤドラン (ガラル)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "どく",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 117,
+      "pokemon": [
+        {
+          "name": "ウェーニバル",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 118,
+      "pokemon": [
+        {
+          "name": "ウインディ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 119,
+      "pokemon": [
+        {
+          "name": "フーディン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー"
+          ]
+        },
+        {
+          "name": "メガフーディン",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "フーディン",
+          "types": [
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 120,
+      "pokemon": [
+        {
+          "name": "コータス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 121,
+      "pokemon": [
+        {
+          "name": "ファイアロー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 122,
+      "pokemon": [
+        {
+          "name": "カットロトム",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき",
+            "くさ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 123,
+      "pokemon": [
+        {
+          "name": "バクフーン (ヒスイ)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 124,
+      "pokemon": [
+        {
+          "name": "オーダイル",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 125,
+      "pokemon": [
+        {
+          "name": "ニョロトノ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 126,
+      "pokemon": [
+        {
+          "name": "ゴウカザル",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 127,
+      "pokemon": [
+        {
+          "name": "ケンタロス:炎",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう",
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 128,
+      "pokemon": [
+        {
+          "name": "デスカーン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 129,
+      "pokemon": [
+        {
+          "name": "エンニュート",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "どく",
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 130,
+      "pokemon": [
+        {
+          "name": "ジュナイパー (ヒスイ)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 131,
+      "pokemon": [
+        {
+          "name": "チルタリス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ドラゴン",
+            "ひこう"
+          ]
+        },
+        {
+          "name": "メガチルタリス",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "チルタリス",
+          "types": [
+            "ドラゴン",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 132,
+      "pokemon": [
+        {
+          "name": "ランクルス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 133,
+      "pokemon": [
+        {
+          "name": "ルガルガン (たそがれ)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "いわ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 134,
+      "pokemon": [
+        {
+          "name": "グレイシア",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "こおり"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 135,
+      "pokemon": [
+        {
+          "name": "クレッフィ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 136,
+      "pokemon": [
+        {
+          "name": "バンバドロ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 137,
+      "pokemon": [
+        {
+          "name": "ルチャブル",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 138,
+      "pokemon": [
+        {
+          "name": "カイロス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし"
+          ]
+        },
+        {
+          "name": "メガカイロス",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "カイロス",
+          "types": [
+            "むし",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 139,
+      "pokemon": [
+        {
+          "name": "スピアー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし",
+            "どく"
+          ]
+        },
+        {
+          "name": "メガスピアー",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "スピアー",
+          "types": [
+            "むし",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 140,
+      "pokemon": [
+        {
+          "name": "カラマネロ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 141,
+      "pokemon": [
+        {
+          "name": "チリーン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 142,
+      "pokemon": [
+        {
+          "name": "ハガネール",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "はがね",
+            "じめん"
+          ]
+        },
+        {
+          "name": "メガハガネール",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ハガネール",
+          "types": [
+            "はがね",
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 143,
+      "pokemon": [
+        {
+          "name": "ドダイトス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 144,
+      "pokemon": [
+        {
+          "name": "ワルビアル",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 145,
+      "pokemon": [
+        {
+          "name": "ケケンカニ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう",
+            "こおり"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 146,
+      "pokemon": [
+        {
+          "name": "サンダース",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 147,
+      "pokemon": [
+        {
+          "name": "キョジオーン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "いわ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 148,
+      "pokemon": [
+        {
+          "name": "ミカルゲ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 149,
+      "pokemon": [
+        {
+          "name": "ヌメルゴン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 150,
+      "pokemon": [
+        {
+          "name": "カイリキー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 151,
+      "pokemon": [
+        {
+          "name": "オンバーン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ひこう",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 152,
+      "pokemon": [
+        {
+          "name": "ジャラランガ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ドラゴン",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 153,
+      "pokemon": [
+        {
+          "name": "アリアドス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 154,
+      "pokemon": [
+        {
+          "name": "デンリュウ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき"
+          ]
+        },
+        {
+          "name": "メガデンリュウ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "デンリュウ",
+          "types": [
+            "でんき",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 155,
+      "pokemon": [
+        {
+          "name": "ペロリーム",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 156,
+      "pokemon": [
+        {
+          "name": "アマージョ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 157,
+      "pokemon": [
+        {
+          "name": "ブロスター",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 158,
+      "pokemon": [
+        {
+          "name": "ピジョット",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル",
+            "ひこう"
+          ]
+        },
+        {
+          "name": "メガピジョット",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ピジョット",
+          "types": [
+            "ノーマル",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 159,
+      "pokemon": [
+        {
+          "name": "オニゴーリ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "こおり"
+          ]
+        },
+        {
+          "name": "メガオニゴーリ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "オニゴーリ",
+          "types": [
+            "こおり"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 160,
+      "pokemon": [
+        {
+          "name": "ムシャーナ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 161,
+      "pokemon": [
+        {
+          "name": "ジジーロン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 162,
+      "pokemon": [
+        {
+          "name": "ヤドキング",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "みず",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 163,
+      "pokemon": [
+        {
+          "name": "ゾロアーク",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 164,
+      "pokemon": [
+        {
+          "name": "フォレトス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "むし",
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 165,
+      "pokemon": [
+        {
+          "name": "カミツオロチ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 166,
+      "pokemon": [
+        {
+          "name": "ゴルーグ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん",
+            "ゴースト"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 167,
+      "pokemon": [
+        {
+          "name": "アマルルガ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "いわ",
+            "こおり"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 168,
+      "pokemon": [
+        {
+          "name": "モルペコ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 169,
+      "pokemon": [
+        {
+          "name": "キュウコン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 170,
+      "pokemon": [
+        {
+          "name": "チャーレム",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう",
+            "エスパー"
+          ]
+        },
+        {
+          "name": "メガチャーレム",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "チャーレム",
+          "types": [
+            "かくとう",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 171,
+      "pokemon": [
+        {
+          "name": "タイレーツ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 172,
+      "pokemon": [
+        {
+          "name": "オーロット",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト",
+            "くさ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 173,
+      "pokemon": [
+        {
+          "name": "ドサイドン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん",
+            "いわ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 174,
+      "pokemon": [
+        {
+          "name": "ニャオニクス (オス)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 175,
+      "pokemon": [
+        {
+          "name": "リキキリン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ノーマル",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 176,
+      "pokemon": [
+        {
+          "name": "アブソル",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく"
+          ]
+        },
+        {
+          "name": "メガアブソル",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "アブソル",
+          "types": [
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 177,
+      "pokemon": [
+        {
+          "name": "ヘルガー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "あく",
+            "ほのお"
+          ]
+        },
+        {
+          "name": "メガヘルガー",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ヘルガー",
+          "types": [
+            "あく",
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 178,
+      "pokemon": [
+        {
+          "name": "エンブオー",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 179,
+      "pokemon": [
+        {
+          "name": "クレベース",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "こおり"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 180,
+      "pokemon": [
+        {
+          "name": "マッギョ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん",
+            "でんき"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 181,
+      "pokemon": [
+        {
+          "name": "ピカチュウ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 182,
+      "pokemon": [
+        {
+          "name": "バリコオル",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "こおり",
+            "エスパー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 183,
+      "pokemon": [
+        {
+          "name": "マホイップ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "フェアリー"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 184,
+      "pokemon": [
+        {
+          "name": "サダイジャ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 185,
+      "pokemon": [
+        {
+          "name": "リーフィア",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 186,
+      "pokemon": [
+        {
+          "name": "ケンタロス:水",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう",
+            "みず"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 187,
+      "pokemon": [
+        {
+          "name": "ロズレイド",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "くさ",
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 188,
+      "pokemon": [
+        {
+          "name": "ライボルト",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき"
+          ]
+        },
+        {
+          "name": "メガライボルト",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "ライボルト",
+          "types": [
+            "でんき"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 189,
+      "pokemon": [
+        {
+          "name": "エモンガ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき",
+            "ひこう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 190,
+      "pokemon": [
+        {
+          "name": "フロストロトム",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "でんき",
+            "こおり"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 191,
+      "pokemon": [
+        {
+          "name": "ガチゴラス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "いわ",
+            "ドラゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 192,
+      "pokemon": [
+        {
+          "name": "バクフーン",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 193,
+      "pokemon": [
+        {
+          "name": "バクーダ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお",
+            "じめん"
+          ]
+        },
+        {
+          "name": "メガバクーダ",
+          "form": "メガシンカ",
+          "is_mega": true,
+          "base_name": "バクーダ",
+          "types": [
+            "ほのお",
+            "じめん"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 194,
+      "pokemon": [
+        {
+          "name": "クレベース (ヒスイ)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "こおり",
+            "いわ"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 195,
+      "pokemon": [
+        {
+          "name": "トリデプス",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "いわ",
+            "はがね"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 196,
+      "pokemon": [
+        {
+          "name": "ドクロッグ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "どく",
+            "かくとう"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 197,
+      "pokemon": [
+        {
+          "name": "アーボック",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "どく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 198,
+      "pokemon": [
+        {
+          "name": "ブースター",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ほのお"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 199,
+      "pokemon": [
+        {
+          "name": "ゴロンダ",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "かくとう",
+            "あく"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 200,
+      "pokemon": [
+        {
+          "name": "パンプジン (ギガだま)",
+          "form": "通常・指定フォルム",
+          "is_mega": false,
+          "types": [
+            "ゴースト",
+            "くさ"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ポケモン2匹のタイプ耐性補完ランキングを検索・比較するツール">
+  <title>Pokémon Pair Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Pokémon Pair Lab ホーム">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>PAIR LAB</span>
+      </a>
+      <p class="topbar-note">DEFENSIVE COMPLEMENT FINDER</p>
+    </header>
+
+    <aside class="sidebar" aria-label="ポケモン選択">
+      <div class="sidebar-heading">
+        <p class="eyebrow">TOP 200 + MEGA</p>
+        <h1>ポケモンを選ぶ</h1>
+      </div>
+      <label class="search-box">
+        <span class="sr-only">ポケモンを検索</span>
+        <input id="pokemon-search" type="search" placeholder="名前・タイプで検索" autocomplete="off">
+        <span aria-hidden="true">⌕</span>
+      </label>
+      <div id="pokemon-list" class="pokemon-list" role="listbox" aria-label="順位順ポケモンリスト"></div>
+    </aside>
+
+    <main class="main-content">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">TEAM BUILDING / DEFENSE</p>
+          <h2 id="page-title">全ペアランキング</h2>
+          <p id="page-description">共通弱点を抑え、互いの弱点を受けられる組み合わせを探します。</p>
+        </div>
+        <div class="hero-stat">
+          <strong id="result-count">—</strong>
+          <span>COMBINATIONS</span>
+        </div>
+      </section>
+
+      <nav class="tabs" aria-label="ランキング表示">
+        <button class="tab is-active" type="button" data-view="global">全体ランキング</button>
+        <button class="tab" type="button" data-view="pokemon">ポケモン別</button>
+      </nav>
+
+      <section class="toolbar" aria-label="絞り込み">
+        <label>
+          <span>ペアを検索</span>
+          <input id="pair-search" type="search" placeholder="ポケモン名を入力">
+        </label>
+        <label>
+          <span>共通弱点</span>
+          <select id="weakness-filter">
+            <option value="all">すべて</option>
+            <option value="0">0個のみ</option>
+            <option value="1">1個以下</option>
+          </select>
+        </label>
+      </section>
+
+      <details class="methodology">
+        <summary>相性スコアの計算方法</summary>
+        <div class="methodology-content">
+          <p>各攻撃タイプの被ダメージ倍率を防御値に変換し、18タイプ分を合計します。無効は防御値3、その他は <code>−log₂(倍率)</code> です。</p>
+          <p class="formula"><var>S<sub>t</sub></var> = 0.75 × max(<var>r₁</var>, <var>r₂</var>) + 0.25 × min(<var>r₁</var>, <var>r₂</var>) − 共通弱点ペナルティ</p>
+          <ul>
+            <li>片方が安全に受けられる価値を75%、弱い側のリスクを25%として評価</li>
+            <li>両方が2倍弱点なら1.5点、どちらかが4倍弱点なら2.5点を減点</li>
+            <li>最終順位は「共通弱点の少なさ → スコア → 弱点補完数 → 重大な共通弱点の少なさ」の順</li>
+          </ul>
+        </div>
+      </details>
+
+      <div id="loading" class="state-panel">ランキングデータを読み込んでいます…</div>
+      <div id="error" class="state-panel is-error" hidden></div>
+      <section id="ranking" class="ranking" aria-live="polite" hidden></section>
+      <button id="load-more" class="load-more" type="button" hidden>さらに50件表示</button>
+    </main>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

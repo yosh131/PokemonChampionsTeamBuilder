@@ -1,0 +1,7 @@
+# Generated full-detail rankings are large and can always be rebuilt.
+data/pokemon_pair_complementarity_all.json
+data/pokemon_pair_complementarity_by_pokemon.json
+
+# Local scraper/runtime artifacts.
+.cache/
+*.log
